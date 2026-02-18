@@ -92,13 +92,5 @@ function awsaccountname () {
     fi
 }
 
-function getDb () {
-    aws ssm get-parameter --name pgHost | jq -r '.Parameter.Value'
-}
-
-function getDbPassword () {
-    aws secretsmanager get-secret-value --secret-id pgAccount | jq -r .SecretString | jq -r .password
-}
-
 # Note: Prompt integration is now handled by Starship
 # See ~/.config/starship.toml for AWS context display configuration

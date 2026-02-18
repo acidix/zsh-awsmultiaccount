@@ -44,8 +44,6 @@ This assumes the `OrganizationAccountAccessRole` in the target account and expor
 
 - `awsaccountid <name>`: Get Account ID from name.
 - `awsaccountname <id>`: Get Account Name from ID.
-- `getDb`: Fetch `pgHost` from SSM Parameter Store.
-- `getDbPassword`: Fetch `pgAccount` password from Secrets Manager.
 
 ## License
 
